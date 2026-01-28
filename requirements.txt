@@ -1,0 +1,7 @@
+streamlit
+yt-dlp
+anthropic
+python-dotenv
+requests
+watchdog
+tenacity
